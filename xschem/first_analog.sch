@@ -19,7 +19,7 @@ C {iopin.sym} 50 -140 0 0 {name=p1 lab=VDD}
 C {ipin.sym} -40 -20 0 0 {name=p3 lab=inv_in}
 C {opin.sym} 190 -20 0 0 {name=p4 lab=inv_out}
 C {iopin.sym} 50 100 0 0 {name=p5 lab=VSS}
-C {/foss/pdks/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 30 -80 0 0 {name=M1
+C {sky130_fd_pr/pfet_01v8.sym} 30 -80 0 0 {name=M1
 W=1
 L=0.15
 nf=1
@@ -33,7 +33,7 @@ sa=0 sb=0 sd=0
 model=pfet_01v8
 spiceprefix=X
 }
-C {/foss/pdks/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 30 40 0 0 {name=M2
+C {sky130_fd_pr/nfet_01v8.sym} 30 40 0 0 {name=M2
 W=1
 L=0.15
 nf=1 
